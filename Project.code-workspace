@@ -1,0 +1,14 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "files.associations": {
+            "*.go": "go",
+            "stm32f10x.h": "c"
+        }
+    },
+    "extensions": {}
+}

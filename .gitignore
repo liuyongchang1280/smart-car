@@ -1,0 +1,39 @@
+# ---- Keil MDK 编译产物 ----
+Objects/
+Listings/
+DebugConfig/
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.axf
+*.hex
+*.map
+*.lst
+*.htm
+*.iex
+*.sct
+*.uvguix.*
+*.uvoptx
+*.uvopt
+*.bak
+*.Bak
+JLinkLog.txt
+JLinkSettings.ini
+
+# ---- EIDE / VSCode ----
+build/
+.eide/log/
+.eide.usr.ctx.json
+.vscode/
+*.ept
+*.eide-template
+
+# ---- 系统 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- 单机生成脚本（含本机绝对路径） ----
+Target 1.BAT
